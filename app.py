@@ -1,7 +1,7 @@
 def add(a, b):
     return a + b
 
-result = add(10, 20)
+result = add(20, 20)
 
 print("Addition Result:", result)
 
